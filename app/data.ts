@@ -26,7 +26,7 @@ export const projects: Project[] = [
 	{
 		id: "02",
 		title: "Wosa",
-		status: "In progress",
+		status: "Complete",
 		summary:
 			"E-commerce style restaurant ordering app with cart, wishlist and dish pages. Built entirely on a phone.",
 		stack: [
