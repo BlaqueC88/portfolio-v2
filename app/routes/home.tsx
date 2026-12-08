@@ -9,6 +9,13 @@ export function meta({}: Route.MetaArgs) {
   ];
 }
 
+// Screenshots live in public/projects. Matched to projects by their id in data.ts.
+// A project with no entry here (or a missing file) simply shows no picture.
+const projectImages: Record<string, { src: string; alt: string }> = {
+  "01": { src: "/projects/invoicing.png", alt: "Invoicing App dashboard with charts" },
+  "02": { src: "/projects/wosa-menu.jpg", alt: "Wosa menu page showing steak dishes" },
+};
+
 const statusStyle: Record<Project["status"], string> = {
   Complete: "bg-hazard text-iron",
   "In progress": "border border-hazard text-hazard",
@@ -28,12 +35,25 @@ function SectionTitle({ n, label }: { n: string; label: string }) {
 }
 
 function ProjectCard({ p }: { p: Project }) {
+  const img = projectImages[p.id];
   return (
     <article className="flex flex-col border border-line bg-steel">
       <header className="flex items-center justify-between border-b border-line px-4 py-2 font-mono text-xs uppercase tracking-widest text-ash">
         <span>Project {p.id}</span>
         <span className={`px-2 py-0.5 ${statusStyle[p.status]}`}>{p.status}</span>
       </header>
+      {img && (
+        <img
+          src={img.src}
+          alt={img.alt}
+          loading="lazy"
+          decoding="async"
+          onError={(e) => {
+            e.currentTarget.style.display = "none";
+          }}
+          className="aspect-video w-full border-b border-line object-cover object-top"
+        />
+      )}
       <div className="flex flex-1 flex-col p-5">
         <h3 className="font-display text-3xl font-extrabold uppercase tracking-tight">
           {p.title}
