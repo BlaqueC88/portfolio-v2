@@ -1,6 +1,6 @@
 // ✏️ EDIT THIS FILE ONLY. Everything on the site reads from here.
 
-export const profile={
+export const profile = {
 	name: "SIBUSISO GABELA",
 	eyebrow: "Junior full-stack developer // Open to work across South Africa",
 	pitch:
@@ -8,20 +8,21 @@ export const profile={
 	location: "Durban, South Africa",
 	email: "blaque.c69@gmail.com",
 	github: "https://github.com/BlaqueC88",
-	linkedin: "https://www.linkedin.com/in/sibusiso-g-84b31868?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+	linkedin:
+		"https://www.linkedin.com/in/sibusiso-g-84b31868?utm_source=share_via&utm_content=profile&utm_medium=member_android",
 };
 
-export type Project={
+export type Project = {
 	id: string;
 	title: string;
-	status: "Complete"|"In progress"|"Planned";
+	status: "Complete" | "In progress" | "Planned";
 	summary: string;
 	stack: string[];
-	live?: string; // TODO: add live URL
-	code?: string; // TODO: add repo URL
+	live?: string;
+	code?: string;
 };
 
-export const projects: Project[]=[
+export const projects: Project[] = [
 	{
 		id: "02",
 		title: "Wosa",
@@ -38,8 +39,8 @@ export const projects: Project[]=[
 			"Joi",
 			"Helmet",
 		],
-		live: "",
-		code: "",
+		live: "https://wosa-theta.vercel.app",
+		code: "https://github.com/BlaqueC88/Wosa",
 	},
 	{
 		id: "01",
@@ -47,7 +48,7 @@ export const projects: Project[]=[
 		status: "Complete",
 		summary:
 			"Full backend-focused invoicing system with authentication, validation and dashboard charts.",
-		stack: ["Express.js","NeDB","EJS","TailwindCSS","Chart.js"],
+		stack: ["Express.js", "NeDB", "EJS", "TailwindCSS", "Chart.js"],
 		live: "",
 		code: "",
 	},
@@ -55,19 +56,33 @@ export const projects: Project[]=[
 		id: "03",
 		title: "Help Desk App",
 		status: "Planned",
-		summary: "Ticketing system for logging, assigning and tracking support requests. Up next.",
-		stack: ["React","Express.js","PostgreSQL"],
+		summary:
+			"Ticketing system for logging, assigning and tracking support requests. Up next.",
+		stack: ["React", "Express.js", "PostgreSQL"],
 	},
 ];
 
-export const toolbox: { group: string; items: string[] }[]=[
-	{ group: "Frontend",items: ["React","TypeScript","React Router","Tailwind CSS","shadcn/ui","Zustand"] },
-	{ group: "Backend",items: ["Node.js","Express.js","Joi","Helmet","Express-Session"] },
-	{ group: "Database",items: ["PostgreSQL","MongoDB","NeDB"] },
-	{ group: "Tools",items: ["Git & GitHub","Termux","Acode","Vercel"] },
+export const toolbox: { group: string; items: string[] }[] = [
+	{
+		group: "Frontend",
+		items: [
+			"React",
+			"TypeScript",
+			"React Router",
+			"Tailwind CSS",
+			"shadcn/ui",
+			"Zustand",
+		],
+	},
+	{
+		group: "Backend",
+		items: ["Node.js", "Express.js", "Joi", "Helmet", "Express-Session"],
+	},
+	{ group: "Database", items: ["PostgreSQL", "MongoDB", "NeDB"] },
+	{ group: "Tools", items: ["Git & GitHub", "Termux", "Acode", "Vercel"] },
 ];
 
-export const about=[
+export const about = [
 	"I spent about three years as an apprentice mechanic on heavy trucks and buses: Freightliner Argosy, Fuso FV, Blue Bird and Mercedes Actros. Mechanical, hydraulic, pneumatic and electronic systems.",
 	"That work taught me to find the root cause instead of swapping parts until it runs. It's the same approach I take to debugging code.",
 	"I taught myself web development and build everything on my phone, which is why I write my own authentication, validation and sanitisation instead of leaning on heavy tooling.",
