@@ -48,9 +48,9 @@ export const projects: Project[] = [
 		status: "Complete",
 		summary:
 			"Full backend-focused invoicing system with authentication, validation and dashboard charts.",
-		stack: ["Express.js", "NeDB", "EJS", "TailwindCSS", "Chart.js"],
-		live: "",
-		code: "",
+		stack: ["Express.js", "PostgreSQL", "EJS", "TailwindCSS", "Chart.js"],
+		live: "https://blue-mali.vercel.app",
+		code: "https://github.com/BlaqueC88/Blue-Mali",
 	},
 	{
 		id: "03",
