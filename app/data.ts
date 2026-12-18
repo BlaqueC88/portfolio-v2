@@ -24,6 +24,16 @@ export type Project = {
 
 export const projects: Project[] = [
 	{
+		id: "01",
+		title: "Invoicing App",
+		status: "Complete",
+		summary:
+			"Full backend-focused invoicing system with authentication, validation and dashboard charts.",
+		stack: ["Express.js", "PostgreSQL", "EJS", "TailwindCSS", "Chart.js"],
+		live: "https://blue-mali.vercel.app",
+		code: "https://github.com/BlaqueC88/Blue-Mali",
+	},
+	{
 		id: "02",
 		title: "Wosa",
 		status: "Complete",
@@ -43,22 +53,20 @@ export const projects: Project[] = [
 		code: "https://github.com/BlaqueC88/Wosa",
 	},
 	{
-		id: "01",
-		title: "Invoicing App",
-		status: "Complete",
-		summary:
-			"Full backend-focused invoicing system with authentication, validation and dashboard charts.",
-		stack: ["Express.js", "PostgreSQL", "EJS", "TailwindCSS", "Chart.js"],
-		live: "https://blue-mali.vercel.app",
-		code: "https://github.com/BlaqueC88/Blue-Mali",
-	},
-	{
 		id: "03",
 		title: "Help Desk App",
-		status: "Planned",
+		status: "In progress",
 		summary:
-			"Ticketing system for logging, assigning and tracking support requests. Up next.",
-		stack: ["React", "Express.js", "PostgreSQL"],
+			"Multi-tenant help desk where each company gets an isolated workspace, enforced by database row-level security. Suggests help articles while people write a ticket, with SLA reports and editable AI reply drafts.",
+		stack: [
+			"React Router 8",
+			"TypeScript",
+			"PostgreSQL",
+			"Row-level security",
+			"Tailwind CSS",
+		],
+		live: "https://helpdesk-nu-neon.vercel.app",
+		code: "https://github.com/BlaqueC88/helpdesk",
 	},
 ];
 
