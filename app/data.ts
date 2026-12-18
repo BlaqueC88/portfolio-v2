@@ -55,7 +55,7 @@ export const projects: Project[] = [
 	{
 		id: "03",
 		title: "Help Desk App",
-		status: "In progress",
+		status: "Complete",
 		summary:
 			"Multi-tenant help desk where each company gets an isolated workspace, enforced by database row-level security. Suggests help articles while people write a ticket, with SLA reports and editable AI reply drafts.",
 		stack: [
